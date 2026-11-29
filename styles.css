@@ -362,3 +362,28 @@
   .skill-command-head span{font-size:6px}
   .skill-command p{font-size:9px!important}
 }
+
+
+/* Keep the orchestration showcase in one grid row.
+   The Claude Skills card is now content-heavy, so spanning two rows creates a
+   large empty area and stretches the orchestration footer unnecessarily. */
+#work .build-grid > .build-card.build-large{
+  grid-row:auto!important;
+  min-height:0!important;
+}
+#work .build-grid > .build-card.build-large .agent-visual{
+  flex:0 0 480px;
+}
+@media(max-width:760px){
+  #work .build-grid > .build-card.build-large{
+    min-height:0!important;
+  }
+  #work .build-grid > .build-card.build-large .agent-visual{
+    flex-basis:410px;
+  }
+}
+@media(max-width:420px){
+  #work .build-grid > .build-card.build-large .agent-visual{
+    flex-basis:370px;
+  }
+}
