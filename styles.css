@@ -8,4 +8,4 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
 
 /* Hero spacing correction: keep scroll cue clear of socials and location label clear of portrait */
-@media(min-width:761px){.hero-bottom{bottom:-16px}.visual-index{bottom:100px}}
+@media(min-width:761px){.hero-bottom{bottom:-42px}.visual-index{bottom:132px}}
