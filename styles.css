@@ -7,5 +7,45 @@
 @media(max-width:420px){.skill-cards{grid-template-columns:1fr}.skill-card{min-height:unset}.skill-card p{min-height:unset}.skill-feature{min-height:530px}.hero-visual{height:455px}.portrait-card{width:77%}.portrait-frame{height:315px}.float-chip{padding:9px 10px}.float-chip strong{font-size:9px}.chip-years{left:0}.chip-ai{right:0}.contact-email{font-size:12px}.contact-details{gap:13px}.detail-count{font-size:24px}.build-large{min-height:720px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
 
-/* Hero spacing correction: keep scroll cue inside the hero and location coordinates visible */
-@media(min-width:761px){.hero-bottom{bottom:22px}.visual-index{bottom:52px}}
+ 
+/* Desktop hero composition: reserve a clear footer row and keep Chennai coordinates visible */
+@media (min-width: 761px) {
+  .hero {
+    min-height: 780px;
+    padding-top: 82px;
+    padding-bottom: 88px;
+    align-items: center;
+  }
+
+  .hero-copy {
+    padding-bottom: 62px;
+  }
+
+  .hero-visual {
+    height: 540px;
+    transform: translateY(-12px);
+  }
+
+  .visual-index {
+    right: 8px;
+    bottom: 6px;
+    z-index: 4;
+  }
+
+  .hero-bottom {
+    bottom: 22px;
+    left: 0;
+    right: 0;
+    z-index: 5;
+  }
+}
+
+@media (min-width: 761px) and (max-width: 1100px) {
+  .hero {
+    gap: 38px;
+  }
+
+  .visual-index {
+    right: 0;
+  }
+}
