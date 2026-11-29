@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>PS — Prasanna Sundaram</title>
+  <rect width="64" height="64" rx="15" fill="#071426"/>
+  <rect x="2" y="2" width="60" height="60" rx="13" fill="none" stroke="#65d7ef" stroke-opacity=".55" stroke-width="1.5"/>
+  <path d="M12 49V15h40" fill="none" stroke="#0a66c2" stroke-width="2" stroke-linecap="round" opacity=".65"/>
+  <text x="32" y="42" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" letter-spacing="-2.5">
+    <tspan fill="#edf5ff">P</tspan><tspan fill="#65d7ef">S</tspan>
+  </text>
+</svg>
