@@ -316,3 +316,49 @@
   #work .build-large .agent-visual .node-ba{left:76%!important}
   #work .build-large .agent-visual .node-security{left:24%!important}
 }
+
+
+/* Featured Claude Skills — command-by-command descriptions */
+.skill-command-list{
+  display:grid;
+  gap:9px;
+  margin:15px 0 18px;
+}
+.skill-command{
+  padding:10px 12px;
+  border:1px solid rgba(166,199,232,.12);
+  border-radius:6px;
+  background:rgba(4,17,31,.32);
+}
+.skill-command-head{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  margin-bottom:5px;
+}
+.skill-command-head code{
+  color:var(--cyan);
+  font-family:var(--mono);
+  font-size:10px;
+  font-weight:500;
+  white-space:nowrap;
+}
+.skill-command-head span{
+  color:#7189a7;
+  font-family:var(--mono);
+  font-size:7px;
+  letter-spacing:.09em;
+  text-align:right;
+}
+.skill-command p{
+  margin:0!important;
+  color:var(--muted)!important;
+  font-size:9px!important;
+  line-height:1.75!important;
+}
+@media(max-width:760px){
+  .skill-command{padding:11px 12px}
+  .skill-command-head span{font-size:6px}
+  .skill-command p{font-size:9px!important}
+}
