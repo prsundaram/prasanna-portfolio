@@ -208,3 +208,111 @@
   .agent-lines i:nth-child(8),.agent-lines i:nth-child(9){width:100px}
   .agent-lines i:nth-child(5),.agent-lines i:nth-child(6){width:115px}
 }
+
+
+/* FINAL agent diagram layout — ten evenly spaced nodes on one radial system.
+   High-specificity reset prevents legacy node-* offsets from shifting grid items. */
+#work .build-large .agent-visual{
+  display:block!important;
+  position:relative!important;
+  height:480px!important;
+  min-height:480px!important;
+  isolation:isolate;
+}
+#work .build-large .agent-visual .agent-center{
+  position:absolute!important;
+  left:50%!important;
+  top:50%!important;
+  right:auto!important;
+  bottom:auto!important;
+  transform:translate(-50%,-50%)!important;
+  width:118px!important;
+  height:118px!important;
+  z-index:3!important;
+}
+#work .build-large .agent-visual .agent-lines{
+  position:absolute!important;
+  inset:0!important;
+  z-index:1!important;
+  pointer-events:none;
+}
+#work .build-large .agent-visual .agent-lines i{
+  position:absolute!important;
+  left:50%!important;
+  top:50%!important;
+  height:1px!important;
+  transform-origin:left center!important;
+  background:linear-gradient(90deg,rgba(101,215,239,.55),rgba(101,215,239,.08))!important;
+}
+#work .build-large .agent-visual .agent-lines i:nth-child(1){width:215px!important;transform:rotate(-139deg)!important}
+#work .build-large .agent-visual .agent-lines i:nth-child(2){width:190px!important;transform:rotate(-90deg)!important}
+#work .build-large .agent-visual .agent-lines i:nth-child(3){width:215px!important;transform:rotate(-41deg)!important}
+#work .build-large .agent-visual .agent-lines i:nth-child(4){width:270px!important;transform:rotate(-18deg)!important}
+#work .build-large .agent-visual .agent-lines i:nth-child(5){width:270px!important;transform:rotate(18deg)!important}
+#work .build-large .agent-visual .agent-lines i:nth-child(6){width:215px!important;transform:rotate(41deg)!important}
+#work .build-large .agent-visual .agent-lines i:nth-child(7){width:190px!important;transform:rotate(90deg)!important}
+#work .build-large .agent-visual .agent-lines i:nth-child(8){width:215px!important;transform:rotate(139deg)!important}
+#work .build-large .agent-visual .agent-lines i:nth-child(9){width:270px!important;transform:rotate(162deg)!important}
+#work .build-large .agent-visual .agent-lines i:nth-child(10){width:270px!important;transform:rotate(198deg)!important}
+#work .build-large .agent-visual .agent-node{
+  position:absolute!important;
+  inset:auto!important;
+  right:auto!important;
+  bottom:auto!important;
+  transform:translate(-50%,-50%)!important;
+  display:grid!important;
+  place-items:center!important;
+  width:82px!important;
+  max-width:none!important;
+  height:50px!important;
+  padding:0!important;
+  margin:0!important;
+  z-index:4!important;
+  font-size:9px!important;
+  letter-spacing:0!important;
+  white-space:nowrap!important;
+}
+#work .build-large .agent-visual .node-ta{left:26%!important;top:18%!important}
+#work .build-large .agent-visual .node-sa{left:50%!important;top:8%!important}
+#work .build-large .agent-visual .node-ba{left:74%!important;top:18%!important}
+#work .build-large .agent-visual .node-dev{left:88%!important;top:38%!important}
+#work .build-large .agent-visual .node-test{left:88%!important;top:62%!important}
+#work .build-large .agent-visual .node-doc{left:74%!important;top:82%!important}
+#work .build-large .agent-visual .node-review{left:50%!important;top:92%!important}
+#work .build-large .agent-visual .node-security{left:26%!important;top:82%!important}
+#work .build-large .agent-visual .node-ck{left:12%!important;top:62%!important}
+#work .build-large .agent-visual .node-build{left:12%!important;top:38%!important}
+@media(max-width:760px){
+  #work .build-large .agent-visual{height:410px!important;min-height:410px!important}
+  #work .build-large .agent-visual .agent-center{width:96px!important;height:96px!important}
+  #work .build-large .agent-visual .agent-center span{font-size:25px!important}
+  #work .build-large .agent-visual .agent-center small{font-size:6px!important}
+  #work .build-large .agent-visual .agent-node{width:62px!important;height:40px!important;font-size:8px!important}
+  #work .build-large .agent-visual .node-ta{left:24%!important;top:18%!important}
+  #work .build-large .agent-visual .node-sa{left:50%!important;top:8%!important}
+  #work .build-large .agent-visual .node-ba{left:76%!important;top:18%!important}
+  #work .build-large .agent-visual .node-dev{left:88%!important;top:38%!important}
+  #work .build-large .agent-visual .node-test{left:88%!important;top:62%!important}
+  #work .build-large .agent-visual .node-doc{left:76%!important;top:82%!important}
+  #work .build-large .agent-visual .node-review{left:50%!important;top:92%!important}
+  #work .build-large .agent-visual .node-security{left:24%!important;top:82%!important}
+  #work .build-large .agent-visual .node-ck{left:12%!important;top:62%!important}
+  #work .build-large .agent-visual .node-build{left:12%!important;top:38%!important}
+  #work .build-large .agent-visual .agent-lines i:nth-child(1),
+  #work .build-large .agent-visual .agent-lines i:nth-child(3),
+  #work .build-large .agent-visual .agent-lines i:nth-child(6),
+  #work .build-large .agent-visual .agent-lines i:nth-child(8){width:125px!important}
+  #work .build-large .agent-visual .agent-lines i:nth-child(2),
+  #work .build-large .agent-visual .agent-lines i:nth-child(7){width:145px!important}
+  #work .build-large .agent-visual .agent-lines i:nth-child(4),
+  #work .build-large .agent-visual .agent-lines i:nth-child(5),
+  #work .build-large .agent-visual .agent-lines i:nth-child(9),
+  #work .build-large .agent-visual .agent-lines i:nth-child(10){width:160px!important}
+}
+@media(max-width:420px){
+  #work .build-large .agent-visual{height:370px!important;min-height:370px!important}
+  #work .build-large .agent-visual .agent-node{width:54px!important;height:36px!important;font-size:7px!important}
+  #work .build-large .agent-visual .node-ta{left:24%!important}
+  #work .build-large .agent-visual .node-ba{left:76%!important}
+  #work .build-large .agent-visual .node-security{left:24%!important}
+}
