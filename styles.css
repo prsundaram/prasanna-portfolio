@@ -49,3 +49,51 @@
     right: 0;
   }
 }
+
+
+/* Multi-agent orchestration diagram: ten specialist roles around the orchestrator */
+.agent-visual{height:460px}
+.agent-lines{z-index:0}
+.agent-lines i{width:175px}
+.agent-lines i:nth-child(1){transform:rotate(-155deg)}
+.agent-lines i:nth-child(2){transform:rotate(-125deg)}
+.agent-lines i:nth-child(3){transform:rotate(-90deg)}
+.agent-lines i:nth-child(4){transform:rotate(-55deg)}
+.agent-lines i:nth-child(5){transform:rotate(-25deg)}
+.agent-lines i:nth-child(6){transform:rotate(25deg)}
+.agent-lines i:nth-child(7){transform:rotate(55deg)}
+.agent-lines i:nth-child(8){transform:rotate(90deg)}
+.agent-lines i:nth-child(9){transform:rotate(125deg)}
+.agent-lines i:nth-child(10){transform:rotate(155deg)}
+.agent-node{width:62px;height:46px;z-index:1;font-size:9px;letter-spacing:-.04em}
+.agent-center{z-index:2}
+.node-ta{left:5%;top:3%}
+.node-sa{left:calc(50% - 31px);top:0}
+.node-ba{right:5%;top:3%}
+.node-build{left:0;top:43%}
+.node-dev{right:0;top:43%}
+.node-security{left:5%;bottom:3%}
+.node-review{left:calc(50% - 31px);bottom:0}
+.node-test{right:5%;bottom:3%}
+.node-ck{left:18%;bottom:20%}
+.node-doc{right:18%;bottom:20%}
+.agent-roster{font-size:10px!important;line-height:1.85!important;color:#aebfd3!important;margin-top:-2px!important}
+.agent-roster strong{color:#dcecff}
+@media(max-width:760px){
+  .agent-visual{height:370px}
+  .agent-node{width:49px;height:38px;font-size:8px}
+  .node-sa,.node-review{left:calc(50% - 24.5px)}
+  .node-ck{left:17%;bottom:20%}
+  .node-doc{right:17%;bottom:20%}
+  .agent-center{width:100px;height:100px}
+  .agent-center span{font-size:26px}
+}
+@media(max-width:420px){
+  .agent-visual{height:340px}
+  .agent-node{width:44px;height:35px;font-size:7px}
+  .node-sa,.node-review{left:calc(50% - 22px)}
+  .node-ck{left:15%;bottom:20%}
+  .node-doc{right:15%;bottom:20%}
+  .agent-center{width:92px;height:92px}
+  .agent-center span{font-size:24px}
+}
