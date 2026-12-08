@@ -513,3 +513,18 @@
   .prompt-resource-stat strong{font-size:26px}
   .prompt-resource-stat span{font-size:7px}
 }
+
+
+/* Prompt Playground companion project */
+#work .build-grid>.prompt-playground-card{
+  background:
+    radial-gradient(circle at 92% 0,rgba(101,215,239,.12),transparent 36%),
+    linear-gradient(135deg,rgba(12,34,57,.97),rgba(7,23,40,.97));
+  border-color:rgba(101,215,239,.2);
+}
+.prompt-playground-card .prompt-resource-main>p+p{
+  margin-top:12px;
+}
+.prompt-playground-card .prompt-resource-note{
+  line-height:1.7;
+}
