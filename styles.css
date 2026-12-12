@@ -528,3 +528,21 @@
 .prompt-playground-card .prompt-resource-note{
   line-height:1.7;
 }
+
+/* Compact PS-LLM architecture and model specification in the portfolio */
+.psllm-compact-flow{padding:12px 11px;border:1px solid rgba(166,199,232,.18);border-radius:7px;background:rgba(4,17,31,.34)}
+.psllm-flow-label{margin-bottom:9px;color:var(--cyan);font:500 8px var(--mono);letter-spacing:.14em}
+.psllm-flow-steps{display:grid;grid-template-columns:minmax(0,1fr) 14px minmax(0,1.15fr) 14px minmax(0,1fr);gap:4px;align-items:center}
+.psllm-flow-steps>span{min-height:46px;padding:8px 5px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;border:1px solid rgba(166,199,232,.28);border-radius:5px;background:rgba(34,58,79,.7);color:#edf5fc;font-size:8px;font-weight:700;line-height:1.35}
+.psllm-flow-steps>span:nth-of-type(2){background:rgba(237,145,66,.15);border-color:rgba(237,145,66,.6);color:#ffd2a7}
+.psllm-flow-steps small{margin-top:4px;color:#c5d2df;font-size:6px;line-height:1.35;font-weight:500}
+.psllm-flow-steps i{color:var(--orange);font-style:normal;text-align:center;font-size:13px}
+.psllm-flow-engine{display:flex;align-items:center;gap:9px;margin-top:9px;padding:8px 9px;border-left:2px solid var(--orange);background:rgba(255,255,255,.045)}
+.psllm-flow-engine b{flex:0 0 auto;color:var(--cyan);font:700 9px var(--display)}
+.psllm-flow-engine span{color:#c3d3e3;font-size:7px;line-height:1.5}
+.psllm-compact-specs{display:grid;gap:0}
+.psllm-compact-specs>div{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding:8px 1px;border-bottom:1px solid rgba(180,207,237,.1)}
+.psllm-compact-specs>div:last-child{border-bottom:0}
+.psllm-compact-specs span{color:#8ea2b8;font-size:8px;line-height:1.4}
+.psllm-compact-specs strong{color:#e2edf7;font-size:8px;line-height:1.4;text-align:right;font-weight:700}
+@media(max-width:420px){.psllm-compact-flow{padding:10px 8px}.psllm-flow-steps{grid-template-columns:minmax(0,1fr) 11px minmax(0,1.15fr) 11px minmax(0,1fr);gap:2px}.psllm-flow-steps>span{font-size:7px;padding:6px 3px}.psllm-flow-steps small{font-size:5px}.psllm-flow-engine{gap:6px}.psllm-flow-engine span{font-size:6px}.psllm-compact-specs>div{gap:7px}.psllm-compact-specs span,.psllm-compact-specs strong{font-size:7px}}
