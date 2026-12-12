@@ -550,3 +550,21 @@
 .psllm-flow-icon{width:17px;height:17px;flex:0 0 auto;margin-bottom:2px;stroke:#f0a35e;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .psllm-flow-steps>span:nth-of-type(2) .psllm-flow-icon{stroke:#ffd0a3}
 @media(max-width:420px){.psllm-flow-icon{width:15px;height:15px;stroke-width:1.8}}
+
+/* Compact internal T5 inference pipeline */
+.psllm-flow-engine{display:block}
+.psllm-engine-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.psllm-engine-heading b{color:var(--cyan);font:500 7px var(--mono);letter-spacing:.12em}
+.psllm-engine-heading span{padding:4px 6px;border:1px solid rgba(237,145,66,.35);border-radius:4px;color:#ffd0a3;font:500 6px var(--mono);letter-spacing:.06em}
+.psllm-engine-steps{display:grid;grid-template-columns:minmax(0,1fr) 10px minmax(0,1fr) 10px minmax(0,1fr) 10px minmax(0,1fr);align-items:stretch;gap:3px}
+.psllm-engine-stage{min-width:0;min-height:70px;padding:7px 4px;border:1px solid rgba(166,199,232,.25);border-radius:6px;background:rgba(34,58,79,.72);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center}
+.psllm-engine-stage svg{width:15px;height:15px;stroke:#f0a35e;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.psllm-engine-stage strong{color:#edf5fc;font-size:7px;line-height:1.25}
+.psllm-engine-stage small{color:#c5d2df;font-size:6px;line-height:1.25}
+.psllm-engine-stage.is-decoder{background:rgba(237,145,66,.14);border-color:rgba(237,145,66,.6)}
+.psllm-engine-stage.is-decoder svg{stroke:#ffd0a3}
+.psllm-engine-stage.is-decoder strong,.psllm-engine-stage.is-decoder small{color:#ffe1c5}
+.psllm-engine-stage.is-output{border-color:rgba(110,190,178,.52);background:rgba(36,74,78,.55)}
+.psllm-engine-stage.is-output svg{stroke:#8ee0d5}
+.psllm-engine-steps>i{display:grid;place-items:center;color:var(--orange);font-size:11px;font-style:normal}
+@media(max-width:420px){.psllm-engine-steps{grid-template-columns:minmax(0,1fr) 8px minmax(0,1fr) 8px minmax(0,1fr) 8px minmax(0,1fr);gap:2px}.psllm-engine-stage{min-height:66px;padding:6px 2px}.psllm-engine-stage strong{font-size:6px}.psllm-engine-stage small{font-size:5px}.psllm-engine-stage svg{width:13px;height:13px}.psllm-engine-steps>i{font-size:9px}}
