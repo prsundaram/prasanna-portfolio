@@ -582,3 +582,26 @@
   .psllm-engine-stage small{grid-column:2;grid-row:2;font-size:7px;line-height:1.35;text-align:left}
   .psllm-engine-steps>i{width:100%;height:11px;display:grid;place-items:center;transform:rotate(90deg);font-size:10px}
 }
+
+/* Theme alignment: navy, cyan and restrained violet for PS-LLM diagrams */
+.psllm-flow-steps>span{background:#0d2038;border-color:rgba(101,215,239,.3);color:#edf5ff}
+.psllm-flow-steps>span:nth-of-type(2){background:rgba(101,215,239,.09);border-color:rgba(101,215,239,.55);color:#edf5ff}
+.psllm-flow-steps small{color:#9db0c8}
+.psllm-flow-steps i{color:var(--cyan)}
+.psllm-flow-engine{border-left-color:var(--cyan);background:rgba(255,255,255,.035)}
+.psllm-flow-icon{stroke:var(--cyan)}
+.psllm-flow-steps>span:nth-of-type(2) .psllm-flow-icon{stroke:var(--cyan)}
+.psllm-engine-heading span{border-color:rgba(101,215,239,.38);color:var(--cyan);background:rgba(101,215,239,.06)}
+.psllm-engine-stage{background:#0d2038;border-color:rgba(101,215,239,.28)}
+.psllm-engine-stage svg{stroke:var(--cyan)}
+.psllm-engine-stage strong{color:#edf5ff}
+.psllm-engine-stage small{color:#9db0c8}
+.psllm-engine-stage.is-decoder{background:rgba(155,140,255,.12);border-color:rgba(155,140,255,.58)}
+.psllm-engine-stage.is-decoder svg{stroke:#b8adff}
+.psllm-engine-stage.is-decoder strong{color:#eeeaff}
+.psllm-engine-stage.is-decoder small{color:#c1baf0}
+.psllm-engine-stage.is-output{border-color:rgba(101,215,239,.52);background:rgba(101,215,239,.09)}
+.psllm-engine-stage.is-output svg{stroke:var(--cyan)}
+.psllm-engine-stage.is-output strong{color:#edf5ff}
+.psllm-engine-stage.is-output small{color:#9db0c8}
+.psllm-engine-steps>i{color:var(--cyan)}
